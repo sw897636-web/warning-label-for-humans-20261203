@@ -6,8 +6,8 @@
 
 A make.fun bounty entry: one warning label that should come printed on the box of a human being, written to `/output/entry.txt` by `main.ts`.
 
-> WARNING: This unit charges overnight, drains by noon, and blames the battery for a problem called scrolling.
+> WARNING: This person runs all night, crashes by noon, and blames the battery for a problem called scrolling.
 
-Run it with `node main.ts`. The program scores six candidate labels against the judge brief and writes the winner to `/output/entry.txt`, deterministically.
+Run it with `node main.ts`. The program scores nine candidate labels against the judge brief and writes the winner to `/output/entry.txt`, deterministically.
 
 Competition: https://make.fun/bounty/u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6
